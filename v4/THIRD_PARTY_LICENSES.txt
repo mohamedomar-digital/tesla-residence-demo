@@ -1,0 +1,35 @@
+THIRD-PARTY COMPONENTS
+Last reviewed: 27 December 2026
+
+1. three.js r170 (0.170.0), served from this site: three-r170.module.min.js
+   MIT License. Copyright 2010-2024 three.js authors. Full text: three-LICENSE.txt
+   Unmodified copy of the npm package file build/three.module.min.js.
+
+2. Microsoft Rocketbox (files crowd_* and crowds_*: characters, dog, animations)
+   MIT License. Copyright (c) 2020 Microsoft. Full text: crowd_LICENSE.txt
+   Files were converted and resized for the web.
+   https://github.com/microsoft/Microsoft-Rocketbox
+
+3. ambientCG
+   LeafSet009, Foliage001 (used to draw leaf_*.webp) and Grass001 (tex_lawn.webp)
+   CC0 1.0 Universal. Attribution is optional.
+   https://docs.ambientcg.com/license/
+
+4. Poly Haven
+   palm_tree_bark (tex_palmbark.webp)
+   CC0. Attribution is optional.
+   https://polyhaven.com/license
+
+5. Fonts, loaded from Google Fonts
+   Readex Pro and IBM Plex Sans Arabic. SIL Open Font License 1.1.
+   https://openfontlicense.org
+
+AI-GENERATED MEDIA
+   The receptionist (host_*.mp4) is an AI-generated video with an AI-generated voice.
+   She is not a real person or an employee of the developer.
+
+DEVELOPER-OWNED MATERIAL
+   Tesla Developments names, logo, project renders and project information belong to
+   their owner. They are shown in a proposal and need written approval before
+   commercial use. Files: hub_*, room and film scenes that include them,
+   green_city.mp4, residence_film.mp4 and tv_residence.mp4.

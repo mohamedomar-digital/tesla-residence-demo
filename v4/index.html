@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>مشاريع تسلا | اختار مشروعك وادخله</title>
+<meta name="description" content="سبع مشاريع لتسلا للتطوير العقاري في مكان واحد، وجولة تفاعلية جوه شقة وعمارة وجنينة تسلا ريزيدنس. نموذج مقترح.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#17050b">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@300;400;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Readex+Pro:wght@300;400;600&display=swap" rel="stylesheet"></noscript>
+<link rel="stylesheet" href="style.css?v=18">
+<link rel="preload" as="image" href="hub_cover_p.jpg" media="(orientation:portrait)" fetchpriority="high"><link rel="preload" as="image" href="hub_cover_l.jpg" media="(orientation:landscape)" fetchpriority="high">
+<script type="importmap">{"imports":{"three":"./three-r170.module.min.js"}}</script>
+<script>{const f=window.fetch.bind(window),w=t=>new Promise(r=>setTimeout(r,t));window.fetch=async(u,o)=>{for(let n=0;;n++){try{const r=await f(u,o);if(n>1||r.status<500&&r.status!==429)return r}catch(e){if(n>1)throw e}await w(400*(n+1))}}}</script>
+<link rel="modulepreload" href="three-r170.module.min.js"><link rel="modulepreload" href="main.js?v=18"><link rel="modulepreload" href="render.js?v=18"><link rel="modulepreload" href="film.js?v=18"><link rel="modulepreload" href="scene.js?v=18"><link rel="modulepreload" href="hub.js?v=18"><link rel="modulepreload" href="live.js?v=18"><link rel="modulepreload" href="garden.js?v=18"><link rel="modulepreload" href="exterior.js?v=18"><link rel="modulepreload" href="life.js?v=18"><link rel="modulepreload" href="car.js?v=18"><link rel="modulepreload" href="crowd.js?v=18"><link rel="modulepreload" href="people.js?v=18"><link rel="modulepreload" href="body.js?v=18"><link rel="modulepreload" href="host.js?v=18"><link rel="modulepreload" href="aerial.js?v=18"><link rel="modulepreload" href="shops.js?v=18"><link rel="modulepreload" href="measure.js?v=18">
+</head>
+<body class="loading">
+<canvas id="c" aria-label="جولة ثلاثية الأبعاد داخل الشقة"></canvas><video id="film" playsinline preload="auto" aria-hidden="true" tabindex="-1" data-kp="13.158" data-kl="13.158"></video>
+
+<section id="hub" class="on" aria-label="مشاريع تسلا">
+  <div id="hubbg"><img alt=""><canvas aria-hidden="true"></canvas></div>
+  <p class="mark" dir="ltr">TESLA <span>DEVELOPMENTS</span></p>
+  <div id="hubtx"><h1></h1><p></p><div class="row"></div></div>
+  <button id="findgo" class="ghost">ساعدني أختار</button>
+  <nav id="hubnav" aria-label="اختار المشروع"><h2>اختار المشروع، أو حرّك السكرول</h2><div></div></nav>
+  <small>نموذج مقترح، تصميم Mohamed Omar | Digital. غلاف ريزيدنس تصور 3D، وباقي الصور من موقع تسلا الرسمي</small>
+</section>
+<section id="aer" aria-label="المشروع من فوق"><canvas aria-hidden="true"></canvas><div id="aerpins"></div><button id="aerX" class="x" aria-label="ارجع للمشاريع">✕</button><div id="aertx"><h2></h2><p></p><div class="row"><button id="aerGo" class="cta"></button></div></div><p id="aerhint">اسحب الصورة عشان تتفرج</p><small>التصميم الرسمي لتسلا. الحركة ومكان العمارة تصور تخيلي</small></section>
+<div id="cine"><i></i><i></i><div></div><button id="cineGo" class="ghost">تخطي</button></div>
+<div id="load"><p class="mark" dir="ltr">TESLA <span>RESIDENCE</span></p><div class="bar"><i></i></div><p id="loadmsg">بنفرش الشقة...</p></div>
+
+<header>
+  <p class="mark" dir="ltr">TESLA <span>RESIDENCE</span></p>
+  <nav aria-label="تحكم">
+    <div id="sky" role="group" aria-label="وقت اليوم"><button type="button" data-sky="day" aria-pressed="false">صبح</button><button type="button" data-sky="set" aria-pressed="false">غروب</button><button type="button" data-sky="night" aria-pressed="true">ليل</button></div>
+    <button id="bLamp" class="in" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0 0 12 3Z"/></svg><b>النور</b></button>
+    <button id="bSound" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.500 9.500ZM15.500 9a4 4 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/></svg><b>الصوت</b></button>
+  </nav>
+</header>
+
+<section id="hero">
+  <h1>ادخل شقتك<br>قبل ما تتبني</h1>
+  <p>غرفتين، 103 متر، على جنينة تسلا ريزيدنس في 6 أكتوبر. اتمشى جواها وشوف المساحة بعينك.</p>
+  <div class="row"><button id="enter" class="cta">ادخل الشقة</button><button class="ghost" data-bld>اختار دورك</button><button class="ghost" data-yard>اتمشى في الجنينة</button><button class="ghost" data-top>شوفها من فوق</button></div>
+  <button id="toHub">كل مشاريع تسلا</button>
+</section>
+<div id="real"><video muted playsinline preload="none"></video><button id="realX" class="x" aria-label="قفل">✕</button><div><p><b></b><span></span></p><button id="realGo" class="cta"></button></div></div>
+<button id="pin" aria-label="ادخل الشقة"><i></i><span>شقتك هنا</span></button>
+
+<nav id="places" aria-label="أماكن الكمبوند"></nav>
+<div id="hud" class="in">
+  <div id="where"><h2></h2><p dir="ltr"></p></div>
+  <div id="map" dir="ltr"></div>
+  <div id="rooms" role="group" aria-label="أوض الشقة"></div>
+  <div id="lift" class="hm" role="group" aria-label="غيّر الدور"><button id="lUp" type="button" aria-label="دور فوق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg></button><b></b><button id="lDn" type="button" aria-label="دور تحت"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
+  <div id="svc" role="group" aria-label="ادخل الخدمات"></div>
+  <div id="pins"></div>
+  <p id="hint"></p>
+  <div id="acts"><button id="tour" class="ghost">جولة لوحدها</button><button id="decor" class="ghost hm">غيّر الديكور</button><button id="shopX" class="ghost">اطلع على الممشى</button><button class="cta" data-open="info">احجز معاينة</button></div>
+  <div id="stick" aria-hidden="true"><i></i></div>
+</div>
+
+<nav id="go" aria-label="روح لأي مكان"><button type="button" data-go="flat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11 12 4l8 7M6 10v10h12V10M10 20v-6h4v6"/></svg><b>جوه الشقة</b></button><button type="button" data-go="top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 8.500 12 4l8.500 4.500L12 13ZM3.500 13 12 17.500 20.500 13M3.500 17 12 21.500 20.500 17"/></svg><b>من فوق</b></button><button type="button" data-go="yard"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-9M12 12c-5 0-7-3-7-6 2 0 3 .5 4 1.500C9.500 5 11 3.500 12 3c1 .5 2.500 2 3 4.500 1-1 2-1.500 4-1.500 0 3-2 6-7 6ZM5 21h14"/></svg><b>الجنينة</b></button><button type="button" data-go="bld"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 21V4h12v17M4 21h16M9.500 8h5M9.500 12h5M9.500 16h5"/></svg><b>الأدوار</b></button><button type="button" data-go="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h7v6H4ZM13 5h7v6h-7ZM4 13h7v6H4ZM13 13h7v6h-7Z"/></svg><b>الرئيسية</b></button></nav>
+<div id="mzs" aria-hidden="true"></div>
+<div id="msr" role="group" aria-label="المخطط والمقاسات"><button id="mPlan" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4ZM4 11h8M12 4v4M12 11v9M16 11h4"/></svg><b>المخطط</b></button><button id="mDim" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h18v6H3ZM7 9v3M11 9v3M15 9v3M19 9v3"/></svg><b>المقاسات</b></button></div>
+<div id="labs" aria-label="أوض الشقة"></div>
+<div id="topbar"><p>دوس على أي أوضة وانزل جواها</p><button class="cta" data-open="info">احجز معاينة</button><button id="p2d" class="ghost" type="button">المخطط المرسوم</button></div>
+<div id="szs" role="group" aria-label="كل مقاسات الشقة"><h3>كل مقاسات الشقة<button class="sx" type="button" aria-label="قفل">✕</button></h3><ul></ul><p>المساحة المعلنة 103 م²</p><button id="szTop" class="cta" type="button">شوفها على المخطط</button></div>
+
+<div id="flrs" role="group" aria-label="أدوار العمارة"></div>
+<div id="fcR" class="fcard"><h3></h3><div dir="ltr"></div><p></p></div>
+<button id="fcL" class="fcard" type="button"><h3></h3><canvas width="360" height="220"></canvas><p>دوس وبص من التراس</p></button>
+<div id="bldbar"><h2>اختار دورك</h2><p><span class="tip">لف حوالين العمارة من أي ناحية، ودوس على أي دور تطير وتدخله. </span>عدد الأدوار تصور تخيلي.</p><button class="cta" data-open="info">احجز معاينة</button></div>
+<div id="vw"><h2></h2><p></p><div class="row"><button id="vIn" class="cta"></button><button id="vUp" class="ghost">دور فوق</button><button id="vDn" class="ghost">دور تحت</button></div></div>
+
+<dialog id="sheet"><button class="x" aria-label="قفل">✕</button><h2></h2><p class="at"></p><dl></dl><p class="more"></p><div class="row"><a class="cta" href="tel:15903">اتصل بـ 15903</a><a class="ghost wa" target="_blank" rel="noopener">واتساب المبيعات</a></div><a class="off" target="_blank" rel="noopener">صفحة المشروع على موقع تسلا</a><p class="fine">المعلومات من موقع تسلا الرسمي يوم 25 ديسمبر 2026، وممكن تتغير. الأسعار والوحدات المتاحة من فريق المبيعات.</p></dialog>
+<dialog id="find"><button class="x" aria-label="قفل">✕</button><h2>ساعدني أختار</h2><label for="area">المساحة اللي في بالك <output></output></label><input id="area" type="range" min="85" max="255" step="5" value="130"><div class="chips" role="group" aria-label="المكان"></div><p class="res" aria-live="polite"></p><div class="list"></div><a class="cta wa" target="_blank" rel="noopener">ابعت طلبك واتساب</a></dialog>
+<dialog id="plan"><button class="x" aria-label="قفل">✕</button><h2>مخطط الشقة، 103 م²</h2><div id="plansvg"></div><p class="tipp">دوس على أي أوضة تروح لها.</p><p class="fine">الطول والعرض من مخطط الشقة المنشور على موقع تسلا، ومساحة كل أوضة حاصل ضربهم. الـ103 م² هي مساحة الشقة المعلنة، فطبيعي تبقى أكبر من مجموع الأوض. الأوض في الجولة مرسومة أوسع شوية من المقاس المكتوب عشان تتفرج براحتك، والمرجع هو الرقم المكتوب. الفرش تصور تخيلي.</p></dialog>
+<dialog id="info">
+  <button class="x" aria-label="قفل">✕</button>
+  <h2>غرفتين Unit C، 103 م²</h2>
+  <dl id="dims"></dl>
+  <p>تسلا ريزيدنس على 109,200 م² في السادس من أكتوبر، قريب من جامعة MSA ومول مصر. أكتر من 75% من المساحة خضرا ومية.</p>
+  <div class="row"><a class="cta" href="tel:15903">اتصل بـ 15903</a><a class="ghost" target="_blank" rel="noopener" href="https://wa.me/201008063807?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D8%B9%D8%A7%D9%8A%D9%86%D8%A9%20%D9%84%D8%B4%D9%82%D8%A9%20103%20%D9%85%D8%AA%D8%B1%20%D9%81%D9%8A%20%D8%AA%D8%B3%D9%84%D8%A7%20%D8%B1%D9%8A%D8%B2%D9%8A%D8%AF%D9%86%D8%B3">واتساب المبيعات</a></div>
+  <p class="fine">المقاسات من مخطط الشقة المنشور على موقع تسلا، وممكن تختلف في التنفيذ. الأوض في الجولة مرسومة أوسع شوية من المقاس المكتوب. الفرش والتشطيب وشكل الكمبوند تصور تخيلي. نموذج مقترح، مش الموقع الرسمي للشركة.</p>
+</dialog>
+<a id="by" href="https://mohamedomar-digital.github.io/" target="_blank" rel="noopener">نموذج مقترح، تصميم Mohamed Omar | Digital</a>
+<script type="module" src="main.js?v=18" onerror="try{const n=+sessionStorage.rl||0;if(n<2){sessionStorage.rl=n+1;setTimeout(()=>location.reload(),700)}}catch{}"></script>
+</body>
+</html>
